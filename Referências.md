@@ -12,11 +12,11 @@ FONSECA, Gabriel Magno França da. **Análise de Desempenho Durante Descarregame
 
 GOOGLE DEVELOPERS. **Protocol Buffers: language guide. Language Guide.** 2021. Disponível em: https://developers.google.com/protocol-buffers/docs/overview. Acesso em: 06 dez. 2021.
 
-GOOGLE. **go.dev, 2020. Using Go at Google.** Disponível em: < https://go.dev/solutions/google/ >. Acesso em: 22 de junho de 2022.
+GOOGLE. go.dev, 2020. **Using Go at Google.** Disponível em: < https://go.dev/solutions/google/ >. Acesso em: 22 de junho de 2022.
 
-GOOGLE. **dart.dev, 2022. Dart overview.** Disponível em: < https://dart.dev/overview >. Acesso em: 23 de junho de 2022.
+GOOGLE. dart.dev, 2022. **Dart overview.** Disponível em: < https://dart.dev/overview >. Acesso em: 23 de junho de 2022.
 
-GOOGLE. **developers.google.com, 2022. Overview.** Disponível em: < https://developers.google.com/protocol-buffers/docs/overview >. Acesso em: 23 de junho de 2022.
+GOOGLE. developers.google.com, 2022. **Protocol Buffers.** Disponível em: < https://developers.google.com/protocol-buffers/docs/overview >. Acesso em: 23 de junho de 2022.
 
 GRIGORIK, Ilya. **Making the Web Faster with HTTP 2.0: HTTP continues to evolve.** 2013. Disponível em: https://queue.acm.org/detail.cfm?id=2555617. Acesso em: 06 dez. 2021.
 
