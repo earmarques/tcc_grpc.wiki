@@ -1,4 +1,3 @@
-# Índice
 
 **[Resumo](https://github.com/earmarques/tcc_grpc/wiki/0.-Resumo)**<br>
 **[1. Introdução](https://github.com/earmarques/tcc_grpc/wiki/1.-Introdu%C3%A7%C3%A3o)**<br>
