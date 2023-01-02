@@ -1,1 +1,1 @@
-Éder Marques - earmarques - earmarques@gmail.com
+Éder Marques - @earmarques - earmarques@gmail.com
